@@ -40,6 +40,7 @@ export const ConfluenceResultListItem = ({ result }: Props) => {
       <ListItem alignItems="center">
         <ListItemIcon>
           <img
+            alt=""
             width="20"
             height="20"
             src="https://cdn.worldvectorlogo.com/logos/confluence-1.svg"

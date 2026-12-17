@@ -396,7 +396,7 @@ You can also use another web image format such as PNG by importing it. To do thi
 import MyCustomLogoFull from './logo/my-company-logo.png';
 
 const LogoFull = () => {
-  return <img src={MyCustomLogoFull} />;
+  return <img alt="My Company" src={MyCustomLogoFull} />;
 };
 ```
 
