@@ -225,7 +225,7 @@ describe('MakeAllImagesCatGifs', () => {
     const { getByTestId } = await TechDocsAddonTester.buildAddonsInTechDocs([
       <MakeAllImagesCatGifs />,
     ])
-      .withDom(<img data-testid="fixture" src="http://example.com/dog.jpg" />)
+      .withDom(<img alt="Dog" data-testid="fixture" src="http://example.com/dog.jpg" />)
       .renderWithEffects();
 
     expect(getByTestId('fixture')).toHaveAttribute(

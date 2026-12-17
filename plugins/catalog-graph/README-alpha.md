@@ -7,12 +7,12 @@ It comes with these features:
 
 - A card that displays the directly related entities to the current entity on the Catalog entity page. It can be customized, for example filtering for specific relations.
 
-  <img src="./catalog-graph-entity-relations-card.png" width="600" />
+  <img alt="Entity relations graph card" src="./catalog-graph-entity-relations-card.png" width="600" />
 
 - A standalone page that can be added to your application providing a viewer for your entity relations.
   This viewer can be used to navigate through the entities and filter for specific relations, you can access it from the card "View Graph" action.
 
-  <img src="./catalog-graph-entity-relations-page.png" width="600" />
+  <img alt="Entity relations graph page" src="./catalog-graph-entity-relations-page.png" width="600" />
 
 ## Table of Content
 

@@ -8,11 +8,11 @@ They are defined in machine readable formats and provide a human readable docume
 
 The plugin provides a standalone list of APIs, as well as an integration into the API tab of a catalog entity.
 
-<img src="./docs/api_list.png" width="800" />
+<img alt="API list" src="./docs/api_list.png" width="800" />
 
-<img src="./docs/openapi_definition.png" width="800" />
+<img alt="OpenAPI definition" src="./docs/openapi_definition.png" width="800" />
 
-<img src="./docs/entity_tab_api.png" width="800" />
+<img alt="Catalog entity API tab" src="./docs/entity_tab_api.png" width="800" />
 
 Right now, the following API formats are supported:
 
